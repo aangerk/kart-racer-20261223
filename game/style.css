@@ -1,0 +1,4 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0b2233;font-family:Verdana,Geneva,sans-serif}
+#wrap{display:flex;align-items:center;justify-content:center;min-height:100vh;background:radial-gradient(ellipse at 50% 40%,#16405c,#0b2233 75%)}
+canvas{display:block;width:min(1280px,100vw);height:auto;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.55);cursor:pointer}
